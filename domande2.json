@@ -379,12 +379,12 @@
     "opzioni":[
       "$3x + 5x^2 + 6x^5$",
       "$3e^{x^2} + 2$",
-      "$e^{\\sinx}$",
+      "$e^{\\sin(x)}$",
       "$\\sum_{n = 1}^{+\\infty} \\frac{\\partial^n}{x^n}\\delta_0$"
     ],
     "risposta_corretta": [
       "$3x + 5x^2 + 6x^5$",
-      "$e^{\\sinx}$"
+      "$e^{\\sin(x)}$"
     ],
     "spiegazione": "$e^{\\sinx}$ è una funzione limitata su $\\mathbb{R}$ e ogni funzione limitata su $\\marhbb{R}$ è a crescita al più polinomiale"
   },
@@ -404,7 +404,7 @@
       "$F(u*v) \\in L^2(\\mathbb{R})$",
       "$F(u)$ è continua"
     ],
-    "spiegazione": "$u \\in L^1, v \\in L^2 \\implies u*v \\in L^2$. Per Plancherel, $F$ è un isomorfismo di $L^2$. Inoltre, $F$ è continua"
+    "spiegazione": "$u \\in L^1, v \\in L^2 \\implies u*v \\in L^2$ (da Young). Per Plancherel, $F$ è un isomorfismo di $L^2$. Inoltre, $F$ è continua (Riemann-Lebesgue)"
   },
   {
     "id":37,
@@ -414,7 +414,7 @@
     "domanda": "Calcolare la trasformata di Fourier di $d\\delta_0$ in $\\xi = 3$",
     "opzioni": [],
     "risposta_corretta": "4",
-    "spiegazione":""
+    "spiegazione":"$\\langle \\delta_0, \\varphi \\rangle = \\varphi(0): \\langle \\mathcal{F} \\delta_0, \\varphi \\rangle = \\langle \\delta_0, \\mathcal{F}\\varphi \\rangle = \\mathcal{F}(\\varphi(0)) = \\int \\varphi(x) e^0 dx = 1$"
   },
   {
     "id":38,
@@ -434,7 +434,7 @@
     "domanda": "Sia $\\phi$ una funzione test su $\\mathbb{R}$. La sua trasformata di Fourier appartiene alla classe di Schwartz?",
     "opzioni": ["Vero","Falso"],
     "risposta_corretta": "Vero",
-    "spiegazione":""
+    "spiegazione":"$\\mathscr{D} \\subset \\mathscr{S}, \\space \\varphi \\in \\mathscr{S} \\implies \\hat{\\varphi} \\in \\mathscr{S}$ (prop 3.7, cap. 6)"
   },
   {
     "id":40,
@@ -451,7 +451,7 @@
     "nota":"Esercitazione EA4",
     "argomento":"Fourier",
     "tipo":"vero_falso",
-    "domanda": "Sia $u: \\mathbb{R}^2 \\to \\mathbb{R}, u(x) = (1 + |x|)^{-5} \\implies \\hat{u} \\in L^2(\\mathbb{R}^2)\\capC^2{\\mathbb{R}^2}$?",
+    "domanda": "Sia $u: \\mathbb{R}^2 \\to \\mathbb{R}, u(x) = (1 + |x|)^{-5} \\implies \\hat{u} \\in L^2(\\mathbb{R}^2)\\C^2{\\mathbb{R}^2}$?",
     "opzioni": ["Vero","Falso"],
     "risposta_corretta": "Vero",
     "spiegazione":""
