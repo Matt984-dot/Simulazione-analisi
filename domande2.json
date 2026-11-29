@@ -444,7 +444,7 @@
     "domanda": "$\\forall u \\in L^1(\\mathbb{R}): |\\xi|\\hat{u} \\in \\mathcal{S}'(\\mathbb{R})$?",
     "opzioni": ["Vero","Falso"],
     "risposta_corretta": "Vero",
-    "spiegazione":""
+    "spiegazione":"$u \\in L^1 \\implies \\hat{u}$ limitata. $|\\xi|\\hat{u}$ cresce al più linearmente"
   },
   {
     "id":41,
@@ -454,6 +454,6 @@
     "domanda": "Sia $u: \\mathbb{R}^2 \\to \\mathbb{R}, u(x) = (1 + |x|)^{-5} \\implies \\hat{u} \\in L^2(\\mathbb{R}^2)\\C^2{\\mathbb{R}^2}$?",
     "opzioni": ["Vero","Falso"],
     "risposta_corretta": "Vero",
-    "spiegazione":""
+    "spiegazione":"Passando in coo. polari provo che $u \\in L^2$. Da Plancherel: $\\hat{u} \\in L^2$. Inoltre, $\\hat{u} \\in C^2$ (prop. 2.2, cap. 6)"
   }
 ]
