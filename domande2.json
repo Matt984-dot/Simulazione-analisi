@@ -538,12 +538,52 @@
   },
   {
     "id":49,
-    "nota": "Scheda 6, ex. ex. 28 (3)",
+    "nota": "Scheda 6, ex. ex. 28 (4)",
     "argomento":"Fourier",
     "tipo":"vero_falso",
     "domanda":"$u \\in \\mathcal{S}(\\mathbb{R}) \\implies u_n(x) = u(\\frac{x}{n}) \\longrightarrow 0$ in $\\mathcal{S}$?",
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Falso",
     "spiegazione": "Per $m = 0 = k: \\sup_x |u(\\frac{x}{n})| = \\sup_y |u(y)| = 0$ sse $u$ è identicamente nulla"
+  },
+  {
+    "id":50,
+    "nota": "Scheda 6, ex. ex. 29 (1)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia $u \\in \\mathcal{S}(\\mathbb{R}): \\space u''' + u' + u = 0 \\implies u = 0$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"Studiando il polinomio caratteristico osservo che ho una soluzione reale negativa e due soluzioni complesse con parte reale positiva. L'unico modo per non far esplodere la soluzione all'infinito è che la soluzione sia nulla"
+  },
+  {
+    "id":51,
+    "nota": "Scheda 6, ex. ex. 29 (2)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia $u \\in \\mathcal{S}(\\mathbb{R}): \\space u(x + 1) = u(x - 1) \\implies u = 0$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"La soluzione è periodica di periodo due, quindi: $0 = \\lim_k u(2k) = \\lim_k u(0) = u(0)$. Inoltre: $u(x) = \\lim_k u(x + 2k) = 0$"
+  },
+  {
+    "id":52,
+    "nota": "Scheda 6, ex. ex. 29 (3)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia $u \\in \\mathcal{S}(\\mathbb{R}): \\space \\xi \\hat{u}(\\xi)$ è limitata?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"$u \\in \\mathcal{S} \\implies \\hat{u} \\in \\mathcal{S}$"
+  },
+  {
+    "id":53,
+    "nota": "Scheda 6, ex. ex. 29 (4)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia $u \\in \\mathcal{S}(\\mathbb{R}): \\space e^x u(x)$ è limitata?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"Alla ricerca di un controesempio"
   }
 ]
