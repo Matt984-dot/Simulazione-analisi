@@ -455,5 +455,55 @@
     "opzioni": ["Vero","Falso"],
     "risposta_corretta": "Vero",
     "spiegazione":"Passando in coo. polari provo che $u \\in L^2$. Da Plancherel: $\\hat{u} \\in L^2$. Inoltre, $\\hat{u} \\in C^2$ (prop. 2.2, cap. 6)"
+  },
+  {
+    "id":42,
+    "nota":"Esercitazione casa 4",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"La trasformata di Fourier di $\\delta_5$ è la funzione costante uguale a $5$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione": "$\\langle \\hat{\\delta_5},\\varphi \\rangle = \\langle \\delta_5, \\hat{\\varphi} = \\hat{\\varphi}(5) = \\int_{\\mathbb{R}} \\varphi(x)e^{-i5x}dx$"
+  },
+  {
+    "id":43,
+    "nota": "Scheda 6, ex. ex. 27 (1)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$u(x) = e^{x-x^2} \\in \\mathcal{S(\\mathbb{R})}$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione": "Chiaramente $u \\in C^{\\infty}$. Inoltre, $\\lim_{|x| \\to +\\infty} x^m u^{(k)}(x) = \\lim_{|x| \\to +\\infty} x^mP_k(x)e^{x-x^2} = 0$, dove $P_k(x)$ è un polinomio di grado $k$."
+  },
+  {
+    "id":44,
+    "nota": "Scheda 6, ex. ex. 27 (2)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$u(x) = (1 + |x|^2)^{-5} \\implies \\hat{u} \\in C^8$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"All'infinito, $u(x) \\sim |x|^{-10}$, $u^k(\\xi) \\sim \\int x^k e^{-ix\\xi}u(x)dx$. Osservo che $|x^k u(x)| \\sim \\frac{1}{|x|^{10 - k}}$ è integrabile sse $10 - k > 1$"
+  },
+  {
+    "id":45,
+    "nota": "Scheda 6, ex. ex. 27 (3)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$u(x) = e^{-\\sqrt{1 + x^2}} \\in \\mathcal{S}$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione": "La funzione è chiaramente $C^{\\infty}$. Quando calcolo la derivata k-esima della funzione ottengo una funzione razionale che tende a zero più lentamente di un'esponenziale. Quindi: $\\lim_{|x| \\to +\\infty} x^m u^{k}(x) = 0$"
+  },
+  {
+    "id":45,
+    "nota": "Scheda 6, ex. ex. 27 (4)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$u(x) = e^{-x^3} \\in \\mathcal{S}$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"La funzione non è limitata"
   }
 ]
