@@ -505,5 +505,45 @@
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Falso",
     "spiegazione":"La funzione non è limitata"
+  },
+  {
+    "id":46,
+    "nota": "Scheda 6, ex. ex. 28 (1)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$u \\in \\mathcal{S}(\\mathbb{R}) \\implies u_n(x) = u(x - n) \\longrightarrow 0$ in $\\mathcal{S}$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"Prendi $m = 0 = k: \\sup_{x \\in \\mathbb{R}} |u(x - n)| \\not= 0$, se $u$ non è identicamente nulla"
+  },
+  {
+    "id":47,
+    "nota": "Scheda 6, ex. ex. 28 (2)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$u \\in \\mathcal{S}(\\mathbb{R}) \\implies u(x) \\in L^3$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"$u$ è continua e decade all'infinito più velocemente di qualsiasi potenza di $|x| \\implies \\exists C > 0: |u(x)| \\leq \\frac{C}{1+x^2}$. Elevo al cubo e osservo che $\\frac{1}{(1 + x^2)^3} \\sim |x|^{-6}$ è integrabile"
+  },
+  {
+    "id":48,
+    "nota": "Scheda 6, ex. ex. 28 (3)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$u \\in \\mathcal{S}(\\mathbb{R}) \\implies \\sum_n u(n)$ è una serie convergente?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"$\\exists M \\geq 0: \\sup_x |x^2u(x)| \\leq M$. Valuto questa disuguaglianza nei punti $x = n$ e osservo che la serie $M\\sum_n \\frac{1}{n^2}$ converge. Quindi la mia serie converge per confronto"
+  },
+  {
+    "id":49,
+    "nota": "Scheda 6, ex. ex. 28 (3)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$u \\in \\mathcal{S}(\\mathbb{R}) \\implies u_n(x) = u(\\frac{x}{n}) \\longrightarrow 0$ in $\\mathcal{S}$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione": "Per $m = 0 = k: \\sup_x |u(\\frac{x}{n})| = \\sup_y |u(y)| = 0$ sse $u$ è identicamente nulla"
   }
 ]
