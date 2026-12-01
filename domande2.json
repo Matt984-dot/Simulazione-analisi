@@ -585,5 +585,45 @@
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Falso",
     "spiegazione":"Alla ricerca di un controesempio"
+  },
+  {
+    "id":54,
+    "nota":"Scheda 6, ex. 30 (1)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"La $\\delta_{x0} \\mathcal{S}'(\\mathbb{R})$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"Verificare la linearità e la continuità"
+  },
+  {
+    "id":55,
+    "nota":"Scheda 6, ex. 30 (2)",
+    "argomento":"Fourier",
+    "tipo": "vero_falso",
+    "domanda":"Data $u(x) = e^{sqrt(|x|)}, T_u \\in \\mathcal{S}'(\\mathbb{R})$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"$e^{\\sqrt{|x|}}$ cresce più velocemente di qualsiasi potenza di $|x|^k$"
+  },
+  {
+    "id":56,
+    "nota":"Scheda 6, ex. 30 (3)",
+    "argomento":"Fourier",
+    "tipo": "vero_falso",
+    "domanda":"Data $u(x) = e^{-\\sqrt{|x|}}, T_u \\in \\mathcal{S}'(\\mathbb{R})$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"$u(x)$ è a crescita al più polinomiale"
+  },
+  {
+    "id":57,
+    "nota":"Scheda 6, ex. ex. 30 (4)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Data $a(x)\\in C_C^{\\infty}(\\mathbb{R}), \\space a(x)\\delta_0 \\in \\mathcal{S}'(\\mathbb{R})$",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"$\\mathcal{S}'$ è uno spazio vettoriale, $\\delta \\in \\mathcal{S}'$"
   }
 ]
