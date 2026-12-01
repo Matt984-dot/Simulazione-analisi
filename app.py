@@ -27,7 +27,12 @@ COLONNE_FOGLIO = [
     "errori_json",
 ]
 
-NOMI_PREDEFINITI = ["Matteo (creatore)", "Matteo (beta tester)"]
+NOMI_PREDEFINITI = [
+    "Matteo (creatore)",
+    "Matteo (beta tester)",
+    "Chiara (sapiente)",
+    "Altro...",
+]
 CHIAVI_PROFILO = ("giocatore_nome", "select_giocatore", "input_giocatore_nuovo")
 
 
@@ -169,7 +174,7 @@ def seleziona_giocatore_sidebar():
             value=valore_iniziale,
             key="input_giocatore_nuovo",
         ).strip()
-        or "Giocatore 3"
+        or "Ospite"
     )
   else:
     giocatore_scelto = scelta_profilo
