@@ -613,7 +613,7 @@
     "tipo": "vero_falso",
     "domanda":"Data $u(x) = e^{-\\sqrt{|x|}}, T_u \\in \\mathcal{S}'(\\mathbb{R})$?",
     "opzioni":["Vero","Falso"],
-    "risposta_corretta":"Falso",
+    "risposta_corretta":"Vero",
     "spiegazione":"$u(x)$ è a crescita al più polinomiale"
   },
   {
@@ -625,5 +625,85 @@
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Vero",
     "spiegazione":"$\\mathcal{S}'$ è uno spazio vettoriale, $\\delta \\in \\mathcal{S}'$"
+  },
+  {
+    "id":58,
+    "nota":"Scheda 6, ex. 31 (1)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia $T$ una distribuzione temperata in $\\mathcal{S}'(\\mathbb{R})$: il prodotto $e^{-x}T$ è ben definito?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"Per $x \\to -\\infty$ l'esponenziale diverge esponenzialmente"
+  },
+  {
+    "id":59,
+    "nota":"Scheda 6, ex. 31 (2)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia $T$ una distribuzione temperata in $\\mathcal{S}'(\\mathbb{R})$: $T_n = \\frac{1}{n}\\tau_n T \\longrightarrow 0$ in $\\mathcal{S}'$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"Dividere per $n$ non basta, prova a fare il conto con $T(x) = -x$"
+  },
+  {
+    "id":60,
+    "nota":"Scheda 6, ex. 31 (3)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia $T$ una distribuzione temperata in $\\mathcal{S}'(\\mathbb{R})$: $T_n = \\phi(x-n)T \\longrightarrow 0$ in $\\mathcal{S}'$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":""
+  },
+  {
+    "id":61,
+    "nota":"Scheda 6, ex. 31 (4)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia $T$ una distribuzione temperata in $\\mathcal{S}'(\\mathbb{R})$: $T_n = x^nT \\longrightarrow 0$ in $\\mathcal{S}'$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"Fai il conto con $T = \\delta_2$ e $\\varphi = e^{-(x-2)^2}$"
+  },
+  {
+    "id":62,
+    "nota":"Scheda 6, ex. 32 (1)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia ${u_n} \\subset L^2(\\mathbb{R}): \\space u_n \\longrightarrow u \\implies \\hat{u_n} \\longrightarrow \\hat{u}$ in $L^2$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"La trasformata di Fourier è lineare su $L^2$ quindi: $\\hat{u_n} - \\hat{u} = \\hat{u_n - u}$, ed è ache continua. Quindi: $|| \\hat{u_n} - \\hat{u}||_{L^2} = ||\\hat{u_n - u}||_{L^2} \\leq C ||u_n - u||_{L^2} \\longrightarrow 0$"
+  },
+  {
+    "id":62,
+    "nota":"Scheda 6, ex. 32 (2)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia ${u_n} \\subset L^2(\\mathbb{R}): \\space {\\hat{u_n}}$ può essere limitata in $L^2$ anche se ${u_n}$ non lo è?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"Da Plancherel, $\\forall u \\in L^2: ||\\hat{u}||_{L^2} = (2\\pi)^{\\frac{n}{2}} ||u||_{L^2}$"
+  },
+  {
+    "id":63,
+    "nota":"Scheda 6, ex. 32 (3)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia ${u_n} \\subset L^2(\\mathbb{R}): \\space \\forall v \\in L^2: \\int v \\hat{u_n}dx \\to 0$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"Controesempio: $u_n(x) = u(x)$, con $u$ non identicamente nulla. Per Plancherel: $\\hat{u_n} = \\hat{u} \\noteq 0$. Sia $v = \\hat{u}: \\int v\\hat{u_n} = \\int \\hat{u}\\hat{u} = ||\\hat{u}||_{L^2}^2 > 0$ che non converge a zero"
+  },
+  {
+    "id":64,
+    "nota":"Scheda 6, ex. 32 (4)",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"Sia ${u_n} \\subset L^2(\\mathbb{R}): \\space u_n \\longrightarrow u$ in $L^2 \\implies T_{u_n} \\to T_u$ in $\\mathcal{S}'$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"$|\\langle T_{u_n} - \\varphi \\rangle - \\langle T_u, \\varphi \\rangle| = |\\int (u_n - u)\\varphi dx| \\leq ||u_m - u||_{L^2}||\\varphi||_{L^2} \\longrightarrow 0$"
   }
 ]
