@@ -772,5 +772,174 @@
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Vero",
     "spiegazione":""
+  },
+  {
+    "id":70,
+    "nota":"Anni precedenti",
+    "argomento":"Distribuzioni",
+    "tipo":"vero_falso",
+    "domanda":"Sia $f$ continua $\\implies f_n(x) = f(nx) \\longrightarrow f(0)\\delta_0$ nel senso delle distribuzioni?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":71,
+    "nota":"Anni precedenti",
+    "argomento":"Distribuzioni",
+    "tipo":"multipla",
+    "domanda":"Quali tra queste sono distribuzioni?",
+    "opzioni":[
+      "$T(\\varphi) = \\sum_i \\varphi(1/i)$",
+      "T(\\varphi) = \\varphi(3) - \\varphi'(3) + \\int_1^2 \\varphi''(t)dt",
+      "$T(\\varphi) = \\min \\varphi$",
+      "T(\\varphi) = \\sum_i \\varphi(e^i)"
+    ],
+    "risposta_corretta":[
+      "T(\\varphi) = \\varphi(3) - \\varphi'(3) + \\int_1^2 \\varphi''(t)dt",
+      "T(\\varphi) = \\sum_i \\varphi(e^i)"
+    ],
+    "spiegazione":""
+  },
+  {
+    "id":72,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Esiste $f \\in W^{1,2}(\\mathbb{R}^2): \\forall n \\in \\mathbb{N}, E_n = x \\in \\mathbb{R}^2: f(x) \\geq n$ ha misura positiva?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":73,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"multipla",
+    "domanda":"Sia $f(x) = |x|^4$ e sia $\\Omega \\subseteq \\mathbb{R}^2$ aperto e limitato con frontiera di classe $C^1$, allora:",
+    "opzioni":[
+      "\\int_{\\partial \\Omega} Tr(f)dx > 0",
+      "$f$ è derivabile q. o. e il gradiente distribuzionale di $f$ coincide col gradiente q. o. di $f$",
+      "$f \\in W^{1,\\infty}(\\Omega)$",
+      "$f \\notin W^{1,1}(\\Omega)$"
+    ],
+    "risposta_corretta":[
+      "$f$ è derivabile q. o. e il gradiente distribuzionale di $f$ coincide col gradiente q. o. di $f$",
+      "$f \\in W^{1,\\infty}(\\Omega)$"
+    ],
+    "spiegazione":""
+  },
+  {
+    "id":74,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Ogni funzione in $W^{1,1}(\\mathbb{R}^2)$ ammette un rappresentante continuo",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":75,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Sia $\\Omega \\subseteq \\mathbb{R}^n$ aperto e limitato con frontiera di classe $C^1$. Ogni funzione $u \\in W^{1,2}(\\Omega)$ con $u > 0$ q. o. ammette una traccia $Tr(u) \\in L^2(\\partial \\Omega)$ tale che $Tr(u) > 0$ per q. o. $x \\in \\partial \\Omega$",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":76,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"multipla",
+    "domanda":"Sia ${u_n}$ successione limitata in $W^{1,2}(\\mathbb{R}^2)$:",
+    "opzioni":[
+      "$\\exists$ una sottosuccessione convergente debolmente in $W^{1,2}(\\mathbb{R}^2)$",
+      "$\\exists$ una sottosuccessione convergente debolmente in $L^100(B_1)$",
+      "$\\exists$ una sottosuccessione convergente uniformemente"
+    ],
+    "risposta_corretta":[
+      "$\\exists$ una sottosuccessione convergente debolmente in $W^{1,2}(\\mathbb{R}^2)$",
+      "$\\exists$ una sottosuccessione convergente debolmente in $L^100(B_1)$"
+    ],
+    "spiegazione":""
+  },
+  {
+    "id":77,
+    "nota":"Anni precedenti",
+    "argomento":"Fourier",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall u \\in L^1: ||u||_{L^1} = ||\\hat{u}||_{L^1}$",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":78,
+    "nota":"Anni precedenti",
+    "argomento":"Distribuzioni",
+    "tipo":"multipla",
+    "domanda":"Sia $T = \\delta_0 -\\delta_1' + T_f$, dove $f \\in L^{\\infty}$",
+    "opzioni":[
+      "T è una misura di Radon",
+      "T è una distribuzione",
+      "T è una distribuzione temperata"
+    ],
+    "risposta_corretta":[
+      "T è una distribuzione",
+      "T è una distribuzione temperata"
+    ],
+    "spiegazione":""
+  },
+  {
+    "id":79,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$u \\in W^{1,3}(\\mathbb{R}^2) \\implies u$ ammette un rappresentante continuo",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":""
+  },
+  {
+    "id":80,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Sia $u \\in W^{1,2}(\\mathbb{R}^2) \\cap C^0(\\mathbb{R}^2)$ e sia ${x_n} \\subseteq \\mathbb{R}^2: |x_n| \\to +\\infty$ per $n \\to + \\infty$. Allora: $\\lim_{n \\to + \\infty} f(x_n) = 0$",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":81,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\exists C > 0: \\forall u \\in W^{1,3}(\\mathbb{R}^2)$ si ha $||u||_{L^3(\\mathbb{R}^2)} \\leq C ||\\nabla u ||_{L^3(\\mathbb{R}^2; \\mathbb{R}^2)}$",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":82,
+    "nota":"Anni precedenti",
+    "argomento":"Sobolev",
+    "tipo":"multipla",
+    "domanda":"Sia $\\u_n \\rightharpoonup u$ in $W^{1,2}(\\mathbb{R}^2)$, allora:",
+    "opzioni":[
+      "Tale successione è di Cauchy in $W^{1,2}(\\mathbb{R}^2)$",
+      "$(\\nabla u_n)n$ è una successione limitata in $L^2(\\mathbb{R}^2; \\mathbb{R}^2)$",
+      "$u \\in W_0^{1,2}(\\mathbb{R}^2)$",
+      "Tale successione è di Cauchy in $L^7(B_1(0))$"
+    ],
+    "risposta_corretta":[
+      "Tale successione è di Cauchy in $W^{1,2}(\\mathbb{R}^2)$",
+      "$(\\nabla u_n)n$ è una successione limitata in $L^2(\\mathbb{R}^2; \\mathbb{R}^2)$",
+      "Tale successione è di Cauchy in $L^7(B_1(0))$"
+    ],
+    "spiegazione":""
   }
 ]
