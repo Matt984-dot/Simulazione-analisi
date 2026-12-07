@@ -791,9 +791,9 @@
     "domanda":"Quali tra queste sono distribuzioni?",
     "opzioni":[
       "$T(\\varphi) = \\sum_i \\varphi(1/i)$",
-      "T(\\varphi) = \\varphi(3) - \\varphi'(3) + \\int_1^2 \\varphi''(t)dt",
+      "$T(\\varphi) = \\varphi(3) - \\varphi'(3) + \\int_1^2 \\varphi''(t)dt$",
       "$T(\\varphi) = \\min \\varphi$",
-      "T(\\varphi) = \\sum_i \\varphi(e^i)"
+      "$T(\\varphi) = \\sum_i \\varphi(e^i)$"
     ],
     "risposta_corretta":[
       "T(\\varphi) = \\varphi(3) - \\varphi'(3) + \\int_1^2 \\varphi''(t)dt",
