@@ -799,7 +799,7 @@
       "T(\\varphi) = \\varphi(3) - \\varphi'(3) + \\int_1^2 \\varphi''(t)dt",
       "T(\\varphi) = \\sum_i \\varphi(e^i)"
     ],
-    "spiegazione":""
+    "spiegazione":"Verificare buona posizione, linearità e continuità"
   },
   {
     "id":72,
@@ -818,12 +818,13 @@
     "tipo":"multipla",
     "domanda":"Sia $f(x) = |x|^4$ e sia $\\Omega \\subseteq \\mathbb{R}^2$ aperto e limitato con frontiera di classe $C^1$, allora:",
     "opzioni":[
-      "\\int_{\\partial \\Omega} Tr(f)dx > 0",
+      "$\\int_{\\partial \\Omega} Tr(f)dx > 0$",
       "$f$ è derivabile q. o. e il gradiente distribuzionale di $f$ coincide col gradiente q. o. di $f$",
       "$f \\in W^{1,\\infty}(\\Omega)$",
       "$f \\notin W^{1,1}(\\Omega)$"
     ],
     "risposta_corretta":[
+      "$\\int_{\\partial \\Omega} Tr(f)dx > 0$",
       "$f$ è derivabile q. o. e il gradiente distribuzionale di $f$ coincide col gradiente q. o. di $f$",
       "$f \\in W^{1,\\infty}(\\Omega)$"
     ],
@@ -941,5 +942,63 @@
       "Tale successione è di Cauchy in $L^7(B_1(0))$"
     ],
     "spiegazione":""
+  },
+  {
+    "id":83,
+    "nota":"Esercitazione casa 5",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Sia $B$ la palla unitaria in $\\mathbb{R}^N. \\space \\forall p \\in [1, + \\infty]$ le funzioni di Sobolev in $W^{1,p}(B) sono integrabili$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"So che: $|B| < + \\infty$, per definizione: $u \\in W^{1,p}(B) \\implies u \\in L^p(B)$. Quindi: $W^{1,p}(B) \\subseteq L^p(B) \\subseteq L^1(B)$"
+  },
+  {
+    "id":84,
+    "nota":"Esercitazione casa 5",
+    "argomento":"Sobolev",
+    "tipo":"multipla",
+    "domanda":"$\\forall \\varphi \\in C_C^{\\infty}(\\mathbb{R}^2)$ non identicamente nulla sia $\\varphi_n(x) = \\varphi(nx)$ allora:",
+    "opzioni":[
+      "$\\lim_{n \\to +\\infty} ||\\varphi_n||_{L^2} = 0$",
+      "$\\lim_{n \\to +\\infty} ||\\varphi_n||_{W^{1,2}} = 0$",
+      "$\\lim_{n \\to +\\infty} ||\\varphi_n||_{W^{1,2}} > 0$",
+      "$\\lim_{n \\to +\\infty} ||\\varphi_n||_{W^{1,2}} = +\\infty$"
+    ],
+    "risposta_corretta":[
+      "$\\lim_{n \\to +\\infty} ||\\varphi_n||_{L^2} = 0$",
+      "$\\lim_{n \\to +\\infty} ||\\varphi_n||_{W^{1,2}} > 0$"
+    ],
+    "spiegazione":"Effettuando il cambio di variabile $y = nx$ ho che: $||\\varphi_n||_{L^2}^2 = \\frac{1}{n^2} \\int|\\varphi(y)^2dy| = \\frac{1}{n}||\\varphi||_{L^2}^2 \\to 0$. Inoltre: $||\\varphi_n||_{W^{1,2}} = ||\\varphi_n||_{L^2} + ||\\nabla \\varphi_n||_{L^2} > 0$. Osservo che per $n \\to +\\infty ||\\nabla \\varphi_n||_{L^2} = ||\\nabla \\varphi||_{L^2}$, che è una costante positiva"
+  },
+  {
+    "id":85,
+    "nota":"Esercitazione casa 5",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Sia $\\Omega \\subset \\mathbb{R}^n$ un aperto e limitato e sia $u \\in C^2(\\mathbb{R}^n) \\implies u \\in W^{1,5(\\Omega)}$",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta": "Vero",
+    "spiegazione":"$u \\in C^2 \\implies u, \\frac_i u \\in C(\\mathbb{R}^n)$ e le sue derivate deboli su $\\Omega$ coincidono con quelle classiche. $\\Omega$ limitato $\\implies \\bar{\\Omega}$ è compatto: per Weierstrass $|u|,|\\frac_i u|$ sono limitate (e quindi stanno in $L^{\\infty}$). Su un insieme di misura finita, ogni funzione limitata di $L^p(\\Omega), \\forall p \\in [1, +\\infty]$. In particolare per $p = 5: \\int_{\\Omega} |u(x)|^5 dx < +\\infty, \\int_{\\Omega} |\\partial_i u|^5dx < +\\infty \\forall i \\implies u \\in W^{1,5}$"
+  },
+  {
+    "id":86,
+    "nota":"Esercitazione casa 5",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$f: \\mathbb{R} \\longrightarrow \\mathbb{R}$ lipschitziana tale che $|f'(x) \\leq 1|$ per q. o. $x \\in \\mathbb{R} \\implies |f(2) - f(1)| \\leq 1$",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"Da Rademacher, ogni funzione lipschitziana è localmente assolutamente continua (quindi $W^{1,1}(]1,2[) = AC(]1,2[)$) ed è derivabile q. o. su $\\mathbb{R}$, con derivata classica $f'$ che coincide q.o. con la derivata debole ed è integrabile su $[1,2]$. Per il teo. fondamentale del calcolo integrale: $f(2) - f(1) = \\int_1^2 f'(x)dx$ per q. o. $x$: $|f(2) - f(1)| = |\\int_1^2 f'(x)dx| \\leq \\int_1^2 |f'(x)|dx \\leq 1$"
+  },
+  {
+    "id":87,
+    "nota":"Esercitazione casa 5",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Sia $\\Omega \\subseteq \\mathbb{R}^2$ aperto e limitato, $f(x) = |x|^4 \\in W^{1,2}(\\Omega)$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"$\\Omega$ limitato $\\implies \\bar{\\Omega}$ compatto. Per Weierstrass, $f, |\\nablaf|$ sono limitate. Su un aperto limitato $\\Omega$ ogni funzione limitato appartiene ad $L^2 \\implies f \\in W^{1,2}(\\Omega)$"
   }
 ]
