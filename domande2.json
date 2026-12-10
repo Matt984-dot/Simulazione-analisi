@@ -809,7 +809,7 @@
     "domanda":"Esiste $f \\in W^{1,2}(\\mathbb{R}^2): \\forall n \\in \\mathbb{N}, E_n = x \\in \\mathbb{R}^2: f(x) \\geq n$ ha misura positiva?",
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Falso",
-    "spiegazione":""
+    "spiegazione":"Osservo che $f \\in W^{1,2}(\\mathbb{R}^2)$ mi impedisce che $f$ si mantenga maggiore o uguale a $n$ su insiemi di misura positiva $\\forall n \\in \\mathbb{N}$ senza violare l'integrabilità richiesta dallo spazio di Sobolev"
   },
   {
     "id":73,
@@ -828,7 +828,7 @@
       "$f$ è derivabile q. o. e il gradiente distribuzionale di $f$ coincide col gradiente q. o. di $f$",
       "$f \\in W^{1,\\infty}(\\Omega)$"
     ],
-    "spiegazione":""
+    "spiegazione":"Per il punto a: osservo che $f$ si annulla solo nell'origine e che per funzioni continue la traccia coincide con $f$ ristretta su $\\partial \\Omega$, quindi: $\\int_{\\partial \\Omega} Tr = \\int_{\\partial \\Omega} f > 0$. Per il punto b: $f \\in C^{\\infty}$ e in particolare è derivabile q. o. e per funzioni $C^1$ il gradiente classico coincide con quello distribuzionale. Per il punto c: $f, \\nabla f$ sono continue su un compatto, quindi per Weierstrass sono limitare $\\implies f \\in L^{\\infty}, \\nabla f \\in L^{\\infty} \\implies f \\in W^{1,\\infty}$"
   },
   {
     "id":74,
@@ -838,7 +838,7 @@
     "domanda":"Ogni funzione in $W^{1,1}(\\mathbb{R}^2)$ ammette un rappresentante continuo",
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Falso",
-    "spiegazione":""
+    "spiegazione":"Questo è vero in dimensione 1 ($W^{1,1}(I) = AC(I)$), ma in dimensione superiore no. In dim. 2 una funzione può avere gradiente integrabile in $L^2$ pur 'oscillando' o crescendo verso un punto singolare abbastanza dolcemente da mantenere $\\nabla u \\in L^1$, ma senza potersi estendere con continuità in quel punto"
   },
   {
     "id":75,
@@ -848,7 +848,7 @@
     "domanda":"Sia $\\Omega \\subseteq \\mathbb{R}^n$ aperto e limitato con frontiera di classe $C^1$. Ogni funzione $u \\in W^{1,2}(\\Omega)$ con $u > 0$ q. o. ammette una traccia $Tr(u) \\in L^2(\\partial \\Omega)$ tale che $Tr(u) > 0$ per q. o. $x \\in \\partial \\Omega$",
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Falso",
-    "spiegazione":""
+    "spiegazione":"La traccia è ben definita su $W^{1,2}(\\Omega)$ ed è monotona: $u \\in W^{1,2}(\\Omega) u \\geq 0 q.o. \\implies Tr(u) \\geq 0 q.o.$ su $\\partial \\Omega$. Ma $u > 0$ q. o. in $\\Omega$ non impedisce che la funzione si annulli su $\\partial \\Omega$. (Come controesempio dvrebbe funzionare $dist(x, \\partial \\Omega)^{\\alpha}$ per opportuni $\\alpha$)"
   },
   {
     "id":76,
