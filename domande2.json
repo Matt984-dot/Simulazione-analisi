@@ -1119,11 +1119,41 @@
     "spiegazione":""
   },
   {
-    "id":97,
-    "nota":"Scheda 7, ex. 38 (4)",
+    "id":98,
+    "nota":"Scheda 7, ex. 39 (1)",
     "argomento":"Sobolev",
     "tipo":"vero_falso",
-    "domanda":"$\\forall f \\in W^{1,2}(\\mathbb{R}^2): n = 1 \\implies \\exists$ un rappresentante $\\tilde{f} \\in C_0^0(\\mathbb{R})$ di $f$?",
+    "domanda":"Per ogni $f_n \\rightharpoonup 0$ in $W^{1,2}(\\mathbb{R}^2)$ si ha che le funzioni $f_n$ sono periodiche?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":99,
+    "nota":"Scheda 7, ex. 39 (2)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Per ogni $f_n \\rightharpoonup 0$ in $W^{1,2}(\\mathbb{R}^2) \\implies f_n \\longrightarrow 0$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":100,
+    "nota":"Scheda 7, ex. 39 (3)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Per ogni $f_n \\rightharpoonup 0$ in $W^{1,2}(\\mathbb{R}^2) \\implies \\partial_x f_n + \\partial_y f_n \\rightharpoonup 0$ in $L^2(\\mathbb{R})$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":""
+  },
+  {
+    "id":101,
+    "nota":"Scheda 7, ex. 39 (4)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"Per ogni $f_n \\rightharpoonup 0$ in $W^{1,2}(\\mathbb{R}^2): f_n \\longrightarrow 0$ uniformemente $\\implies ||\\nabla f_n ||_{L^2} \\to 0$?",
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Falso",
     "spiegazione":""
