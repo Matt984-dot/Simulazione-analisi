@@ -796,8 +796,8 @@
       "$T(\\varphi) = \\sum_i \\varphi(e^i)$"
     ],
     "risposta_corretta":[
-      "T(\\varphi) = \\varphi(3) - \\varphi'(3) + \\int_1^2 \\varphi''(t)dt",
-      "T(\\varphi) = \\sum_i \\varphi(e^i)"
+      "$T(\\varphi) = \\varphi(3) - \\varphi'(3) + \\int_1^2 \\varphi''(t)dt$",
+      "$T(\\varphi) = \\sum_i \\varphi(e^i)$"
     ],
     "spiegazione":"Verificare buona posizione, linearità e continuità"
   },
@@ -858,7 +858,7 @@
     "domanda":"Sia ${u_n}$ successione limitata in $W^{1,2}(\\mathbb{R}^2)$:",
     "opzioni":[
       "$\\exists$ una sottosuccessione convergente debolmente in $W^{1,2}(\\mathbb{R}^2)$",
-      "$\\exists$ una sottosuccessione convergente debolmente in $L^100(B_1)$",
+      "$\\exists$ una sottosuccessione convergente debolmente in $L^{100}(B_1)$",
       "$\\exists$ una sottosuccessione convergente uniformemente"
     ],
     "risposta_corretta":[
@@ -929,7 +929,7 @@
     "nota":"Anni precedenti",
     "argomento":"Sobolev",
     "tipo":"multipla",
-    "domanda":"Sia $\\u_n \\rightharpoonup u$ in $W^{1,2}(\\mathbb{R}^2)$, allora:",
+    "domanda":"Sia $u_n \\rightharpoonup u$ in $W^{1,2}(\\mathbb{R}^2)$, allora:",
     "opzioni":[
       "Tale successione è di Cauchy in $W^{1,2}(\\mathbb{R}^2)$",
       "$(\\nabla u_n)n$ è una successione limitata in $L^2(\\mathbb{R}^2; \\mathbb{R}^2)$",
@@ -948,7 +948,7 @@
     "nota":"Esercitazione casa 5",
     "argomento":"Sobolev",
     "tipo":"vero_falso",
-    "domanda":"Sia $B$ la palla unitaria in $\\mathbb{R}^N. \\space \\forall p \\in [1, + \\infty]$ le funzioni di Sobolev in $W^{1,p}(B) sono integrabili$?",
+    "domanda":"Sia $B$ la palla unitaria in $\\mathbb{R}^N. \\space \\forall p \\in [1, + \\infty]$ le funzioni di Sobolev in $W^{1,p}(B)$ sono integrabili?",
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Vero",
     "spiegazione":"So che: $|B| < + \\infty$, per definizione: $u \\in W^{1,p}(B) \\implies u \\in L^p(B)$. Quindi: $W^{1,p}(B) \\subseteq L^p(B) \\subseteq L^1(B)$"
@@ -979,7 +979,7 @@
     "domanda":"Sia $\\Omega \\subset \\mathbb{R}^n$ un aperto e limitato e sia $u \\in C^2(\\mathbb{R}^n) \\implies u \\in W^{1,5(\\Omega)}$",
     "opzioni":["Vero","Falso"],
     "risposta_corretta": "Vero",
-    "spiegazione":"$u \\in C^2 \\implies u, \\frac_i u \\in C(\\mathbb{R}^n)$ e le sue derivate deboli su $\\Omega$ coincidono con quelle classiche. $\\Omega$ limitato $\\implies \\bar{\\Omega}$ è compatto: per Weierstrass $|u|,|\\frac_i u|$ sono limitate (e quindi stanno in $L^{\\infty}$). Su un insieme di misura finita, ogni funzione limitata di $L^p(\\Omega), \\forall p \\in [1, +\\infty]$. In particolare per $p = 5: \\int_{\\Omega} |u(x)|^5 dx < +\\infty, \\int_{\\Omega} |\\partial_i u|^5dx < +\\infty \\forall i \\implies u \\in W^{1,5}$"
+    "spiegazione":"So che $u \\in C^2 \\implies u, \\frac_i u \\in C(\\mathbb{R}^n)$ e le sue derivate deboli su $\\Omega$ coincidono con quelle classiche. $\\Omega$ limitato $\\implies \\bar{\\Omega}$ è compatto: per Weierstrass $|u|,|\\frac_i u|$ sono limitate (e quindi stanno in $L^{\\infty}$). Su un insieme di misura finita, ogni funzione limitata di $L^p(\\Omega), \\forall p \\in [1, +\\infty]$. In particolare per $p = 5: \\int_{\\Omega} |u(x)|^5 dx < +\\infty, \\int_{\\Omega} |\\partial_i u|^5dx < +\\infty \\forall i \\implies u \\in W^{1,5}$"
   },
   {
     "id":86,
@@ -999,7 +999,7 @@
     "domanda":"Sia $\\Omega \\subseteq \\mathbb{R}^2$ aperto e limitato, $f(x) = |x|^4 \\in W^{1,2}(\\Omega)$?",
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Vero",
-    "spiegazione":"$\\Omega$ limitato $\\implies \\bar{\\Omega}$ compatto. Per Weierstrass, $f, |\\nablaf|$ sono limitate. Su un aperto limitato $\\Omega$ ogni funzione limitato appartiene ad $L^2 \\implies f \\in W^{1,2}(\\Omega)$"
+    "spiegazione":"$\\Omega$ limitato $\\implies \\bar{\\Omega}$ compatto. Per Weierstrass, $f, |\\nabla f|$ sono limitate. Su un aperto limitato $\\Omega$ ogni funzione limitato appartiene ad $L^2 \\implies f \\in W^{1,2}(\\Omega)$"
   },
   {
     "id":88,
@@ -1016,7 +1016,7 @@
     "risposta_corretta":[
       "$\\alpha = 2 \\implies w \\in W^{1,15}(B)$",
       "$\\alpha \\geq 1 \\implies w \\bigcap_k W^{1,k}(B) \\cap W^{1,\\infty}(B)$",
-      "$\\alpha \\geq 0 \\implies w \\in W^{1,2}(B)"
+      "$\\alpha \\geq 0 \\implies w \\in W^{1,2}(B)$"
     ],
     "spiegazione":"Sia $B$ la palla unitaria, passando in coo. polari osservo che la funzione $|x|^{\\beta}$ è integrabile sse $\\beta p > -2$. Fatti i conti e stai muto"
   },
