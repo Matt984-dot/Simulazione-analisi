@@ -863,7 +863,7 @@
     ],
     "risposta_corretta":[
       "$\\exists$ una sottosuccessione convergente debolmente in $W^{1,2}(\\mathbb{R}^2)$",
-      "$\\exists$ una sottosuccessione convergente debolmente in $L^100(B_1)$"
+      "$\\exists$ una sottosuccessione convergente debolmente in $L^{100}(B_1)$"
     ],
     "spiegazione":""
   },
@@ -1011,7 +1011,7 @@
       "$\\alpha = 1 \\implies u \\in W^{1,\\infty}(\\mathbb{R^2})$",
       "$\\alpha = 2 \\implies w \\in W^{1,15}(B)$",
       "$\\alpha \\geq 1 \\implies w \\bigcap_k W^{1,k}(B) \\cap W^{1,\\infty}(B)$",
-      "$\\alpha \\geq 0 \\implies w \\in W^{1,2}(B)"
+      "$\\alpha \\geq 0 \\implies w \\in W^{1,2}(B)$"
     ],
     "risposta_corretta":[
       "$\\alpha = 2 \\implies w \\in W^{1,15}(B)$",
