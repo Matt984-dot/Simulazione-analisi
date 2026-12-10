@@ -1047,5 +1047,85 @@
       "$u \\in L^2(B_1(x)) \\forall x \\in \\mathbb{R}^3$"
     ],
     "spiegazione":"$C_C^{\\infty}(\\mathbb{R}^3)$ è denso in $W^{1,2}(\\mathbb{R}^3) \\implies \\forall u \\in W^{1,2}(\\mathbb{R}^3)$ è limite di una successione di funzioni in $C_C^{\\infty}(\\mathbb{R}^3)$; $u \\in W^{1,2}(\\mathbb{R}^3) \\implies u \\in L^2(\\mathbb{R}^3)$, questo è in particolare vero per $B_1(x)$ (perla monotinia dell'integrale di Lebesgue)"
+  },
+  {
+    "id":91,
+    "nota":"Scheda 7, ex. 37 (1)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall f \\in W^{1,\\infty}(\\mathbb{R}^2), f \\in W^{1,1}(\\mathbb{R}^2)$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":"Poiché siamo in tutto $\\mathbb{R}^2$, questo non è necessariamente vero. Controesempio: $f(x) = 1$"
+  },
+  {
+    "id":92,
+    "nota":"Scheda 7, ex. 37 (2)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall f \\in W^{1,\\infty}(\\mathbb{R}^2), f \\in W^{1,2}(B_1(0)$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":"Mi sto restringendo su una palla quindi è tutto ok"
+  },
+  {
+    "id":93,
+    "nota":"Scheda 7, ex. 37 (3)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall f \\in W^{1,\\infty}(\\mathbb{R}^2): |f(x)| \\leq |x|^{-1} \\forall x \\implies f \\in L^5(\\mathbb{R}^2)$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":""
+  },
+  {
+    "id":94,
+    "nota":"Scheda 7, ex. 37 (4)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall f \\in W^{1,\\infty}(\\mathbb{R}^2): f \\in C^1(\\mathbb{R}^2)$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":""
+  },
+  {
+    "id":95,
+    "nota":"Scheda 7, ex. 38 (1)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall f \\in W^{1,2}(\\mathbb{R}^2): f \\in \\W_0^{1,2}(\\mathbb{R}^n)$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":""
+  },
+  {
+    "id":96,
+    "nota":"Scheda 7, ex. 38 (2)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall f \\in W^{1,2}(\\mathbb{R}^2): n = 2 \\implies \\exists R > 0: |f(x)| \\leq 1$ per q. o. $x \\in \\mathbb{R}^2 \\setminus B_1(0)$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
+  },
+  {
+    "id":97,
+    "nota":"Scheda 7, ex. 38 (3)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall f \\in W^{1,2}(\\mathbb{R}^2): n = 1 \\implies \\exists$ un rappresentante $\\tilde{f} \\in C_0^0(\\mathbb{R})$ di $f$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Vero",
+    "spiegazione":""
+  },
+  {
+    "id":97,
+    "nota":"Scheda 7, ex. 38 (4)",
+    "argomento":"Sobolev",
+    "tipo":"vero_falso",
+    "domanda":"$\\forall f \\in W^{1,2}(\\mathbb{R}^2): n = 1 \\implies \\exists$ un rappresentante $\\tilde{f} \\in C_0^0(\\mathbb{R})$ di $f$?",
+    "opzioni":["Vero","Falso"],
+    "risposta_corretta":"Falso",
+    "spiegazione":""
   }
 ]
