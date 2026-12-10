@@ -16,7 +16,7 @@
             "Esiste un unico $p \\in [1, + \\infty]$ tale che ${\\rho_n}$ è limitata in $L^p(\\mathbb{R}^2)$",
             "$\\lim_{n \\to + \\infty} \\rho_n * f(x) - f(x) = 0$ per ogni funzione continua $f$ e per ogni $x \\in \\mathbb{R}^2$"
         ],
-        "spiegazione": ""
+        "spiegazione": "Sia $\\varphi \\in C_C^{\\infty}$, osservo che posso scrivere $\\varphi(0) = \\int_{\\mathbb{R}^2} \\rho_n(x)\\varphi(0)dx$, applico il cambio di var. $x = \\frac{y}{n} \\implies \\langle T_{\\rho_n}, \\varphi \\rangle = \\int \\rho(y)(\\varphi(\\frac{y}{n}) - \\varphi(0))dy \\to 0$; Calcolando la norma $L^p$ di $\\rho_n$ osservo che, applicando il cambio di var. $y = nx: ||\\rho_n||_{L^1} = !|\\rho||_{L^1} < +\\infty$, mentre per $p > 1$ la norma $L^p$ non è limitata; Applicando il cambio di var. $y = n(x - z)$ noto che $\\rho_n * f(x) - f(x) \\to 0$"
     },
     {
         "id": 2,
@@ -33,7 +33,7 @@
             "$T(\\phi) = \\int_0^{+\\infty} \\phi(t)dt$",
             "$T(\\phi) = 5 \\lim_{n \\to + \\infty} \\phi(\\frac{3}{2n})$"
         ],
-        "spiegazione": ""
+        "spiegazione": "Bisogna verificare linearità e continuità"
     },
     {
         "id": 3,
@@ -50,7 +50,7 @@
              "$u_n \\rightharpoonup u$ in $L^1 \\implies u = 0$",
              "${u_n}$ limitata in $L^1 \\implies \\exists c$ costante ed $\\exists {u_n}$ convergente a $c \\delta_0$ nel senso delle distribuzioni"
         ],
-        "spiegazione": ""
+        "spiegazione": "Sia $v \\in L^{\\infty}(A): ||v||_{L^{\\inft}} \\leq 1$ (estendibile a 0 in $A^c$), allora: $\\int_A uv dx = \\lim_{n \\to \\infty} \\int_A u_n v dx \\leq \\liminf_n \\inf_A |u_n| dx \\to 0 \\implies u = 0 \\text{su} A$; $| \\langle T_{u_n}, \\varphi \\rangle| \\leq \\int |u_n||\\varphi|dx \\leq ||u_n||_{L^1}||\\varphi||_{L^{\\infty}} \\leq M ||\\varphi||_{L^\\infty}$"
     },
     {
         "id": 4,
@@ -60,7 +60,7 @@
         "domanda": "Siano $T_n$ distribuzioni in $D'(\\mathbb{R}): \\langle T_n, \\phi \\rangle = 3 \\phi(2) + \\phi(2n)$ e sia $T$ il limite di $T_n$ in $D'$. Calcolare $\\max{\\langle T, \\phi \\rangle: \\phi \\in D(\\mathbb{R}), ||\\phi|| \\leq 1}$",
         "opzioni":[],
         "risposta_corretta": "3",
-        "spiegazione":""
+        "spiegazione":"Osserva che $\\phi$ ha supporto compatto quindi $\\phi(2n) \\to 0$"
 
     },
     {
@@ -71,7 +71,7 @@
         "domanda": "Sia $u$ la funzione caratteristica di $]-1,5[$ e sia $g$ una funzione test tale che $g(x) = -x^2, \\forall x \\in ]-10,10[$. Calcolare $\\langle T_u',g \\rangle$",
         "opzioni":[],
         "risposta_corretta":"24",
-        "spiegazione":""
+        "spiegazione":"$\\langle T_u', g \\rangle = - \\langle T_u, g' \\rangle = 2 \\int_{-1}^5 x dx = 24$"
     },
     {
         "id": 6,
@@ -91,7 +91,7 @@
         "domanda":"Sia $f: \\mathbb{R} \\longrightarrow \\mathbb{R}, f(x) = z$ se $z \\leq x \\leq z + 1 \\forall x \\in \\mathbb{R}, z \\in \\mathbb{Z}$. Allora $\\langle T_f', \\varphi \\rangle \\geq 0$ per ogni funzione test $\\varphi \\geq 0$",
         "opzioni":["Vero","Falso"],
         "risposta_corretta":"Vero",
-        "spiegazione":""
+        "spiegazione":"Se fai i conti e riordini i termini trovi la serie telescopica, per ipotesi sto prendendo $\\varphi \\geq 0$ e quindi dai"
     },
     {
     "id": 8,
