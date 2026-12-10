@@ -1000,5 +1000,52 @@
     "opzioni":["Vero","Falso"],
     "risposta_corretta":"Vero",
     "spiegazione":"$\\Omega$ limitato $\\implies \\bar{\\Omega}$ compatto. Per Weierstrass, $f, |\\nablaf|$ sono limitate. Su un aperto limitato $\\Omega$ ogni funzione limitato appartiene ad $L^2 \\implies f \\in W^{1,2}(\\Omega)$"
+  },
+  {
+    "id":88,
+    "nota":"Esercitazione casa 5",
+    "argomento":"Sobolev",
+    "tipo":"multipla",
+    "domanda":"Sia $u: \\mathbb{R}^2 \\longrightarrow \\mathbb{R}, \\space u(x) = |x|^{\\alpha}$ e sia $w$ la funzione $u$ ristretta su $B$",
+    "opzioni":[
+      "$\\alpha = 1 \\implies u \\in W^{1,\\infty}(\\mathbb{R^2})$",
+      "$\\alpha = 2 \\implies w \\in W^{1,15}(B)$",
+      "$\\alpha \\geq 1 \\implies w \\bigcap_k W^{1,k}(B) \\cap W^{1,\\infty}(B)$",
+      "$\\alpha \\geq 0 \\implies w \\in W^{1,2}(B)"
+    ],
+    "risposta_corretta":[
+      "$\\alpha = 2 \\implies w \\in W^{1,15}(B)$",
+      "$\\alpha \\geq 1 \\implies w \\bigcap_k W^{1,k}(B) \\cap W^{1,\\infty}(B)$",
+      "$\\alpha \\geq 0 \\implies w \\in W^{1,2}(B)"
+    ],
+    "spiegazione":"Sia $B$ la palla unitaria, passando in coo. polari osservo che la funzione $|x|^{\\beta}$ è integrabile sse $\\beta p > -2$. Fatti i conti e stai muto"
+  },
+  {
+    "id":89,
+    "nota":"Esercitazione casa 5",
+    "argomento":"Sobolev",
+    "tipo":"aperta",
+    "domanda":"Sia $f: \\mathbb{R}^2 \\longrightarrow \\mathbb{R}, (x,y) \\longrightarrow \\chi_{x \\leq 0} + \\chi_{x > 0}(ax + by + c)$ e sia $f \\in W_{loc}^{2,2}(\\mathbb{R}^2)$. Calcolare $3a + 4b + 2c$",
+    "opzioni":[],
+    "risposta_corretta":"5",
+    "spiegazione":"Lungo la retta ${x = 0}$ non ci devono essere salti per $f, \\partial_x f, \\partial_y f$. Devi calcolarti: $\\lim_{x \\to 0^-} f = \\lim_{x \\to 0^+} f, \\space \\lim_{x \\to 0^- \\partial_x f = \\lim_{x \\to 0^+ \\partial_x f}}$"
+  },
+  {
+    "id":90,
+    "nota":"Esercitazione casa 5",
+    "argomento":"Sobolev",
+    "tipo":"multipla",
+    "domanda":"$\\forall u \\in W^{1,2}(\\mathbb{R}^3)$",
+    "opzioni":[
+      "$u \\in W_0^{1,2}(\\mathbb{R}^3)$",
+      "$u \\in L^2(B_1(x)) \\forall x \\in \\mathbb{R}^3$",
+      "$u \\in W_0^{1,2}(B_1(0))$",
+      "$u \\in W^{1,1}(\\mathbb{R}^3 \\setminus B_1(0))$"
+    ],
+    "risposta_corretta":[
+      "$u \\in W_0^{1,2}(\\mathbb{R}^3)$",
+      "$u \\in L^2(B_1(x)) \\forall x \\in \\mathbb{R}^3$"
+    ],
+    "spiegazione":"$C_C^{\\infty}(\\mathbb{R}^3)$ è denso in $W^{1,2}(\\mathbb{R}^3) \\implies \\forall u \\in W^{1,2}(\\mathbb{R}^3)$ è limite di una successione di funzioni in $C_C^{\\infty}(\\mathbb{R}^3)$; $u \\in W^{1,2}(\\mathbb{R}^3) \\implies u \\in L^2(\\mathbb{R}^3)$, questo è in particolare vero per $B_1(x)$ (perla monotinia dell'integrale di Lebesgue)"
   }
 ]
