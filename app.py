@@ -30,7 +30,7 @@ COLONNE_FOGLIO = [
 NOMI_PREDEFINITI = [
     "Matteo (creatore)",
     "Matteo (beta tester)",
-    "Chiara (sapiente)",
+    "Chiara (alpha tester)",
     "Altro...",
 ]
 CHIAVI_PROFILO = ("giocatore_nome", "select_giocatore", "input_giocatore_nuovo")
@@ -114,6 +114,12 @@ def carica_domande(percorso_file):
       return json.load(f)
   except FileNotFoundError:
     st.error(f"File '{percorso_file}' non trovato nella cartella!")
+    return []
+  except json.JSONDecodeError as e:
+    st.error(
+        f"Errore di sintassi in '{percorso_file}' alla riga {e.lineno},"
+        f" colonna {e.colno}: {e.msg}"
+    )
     return []
 
 
@@ -343,7 +349,7 @@ def mostra_statistiche():
       }
       for r in reversed(filtrati[-20:])
   ]
-  st.dataframe(tabella_storico, use_container_width=True, hide_index=True)
+  st.dataframe(tabella_storico, width="stretch", hide_index=True)
 
 
 def main():
@@ -413,12 +419,27 @@ def main():
     num_pesca = max_q
     st.sidebar.info(f"Domande disponibili: **{max_q}**")
   else:
-    max_slider = min(50, max_q)
-    default_val = min(20, max_slider)
+    if "limite_max_domande" not in st.session_state:
+      st.session_state.limite_max_domande = max_q
+    elif st.session_state.limite_max_domande > max_q:
+      st.session_state.limite_max_domande = max_q
+    elif st.session_state.limite_max_domande < 1:
+      st.session_state.limite_max_domande = 1
+
+    limite_max_scelto = int(
+        st.sidebar.number_input(
+            "Limite massimo domande estraibili:",
+            min_value=1,
+            max_value=max_q,
+            step=1,
+            key="limite_max_domande",
+        )
+    )
+    default_val = min(20, limite_max_scelto)
     num_pesca = st.sidebar.slider(
         "Numero di domande da estrarre:",
         min_value=1,
-        max_value=max_slider,
+        max_value=limite_max_scelto,
         value=default_val,
     )
 
@@ -433,7 +454,7 @@ def main():
       or st.session_state.stato_prec != stato_corrente
   ):
     st.session_state.stato_prec = stato_corrente
-    resetta_stato_sessione(preserva_chiavi=("stato_prec",))
+    resetta_stato_sessione(preserva_chiavi=("stato_prec", "limite_max_domande"))
     st.rerun()
 
   if "domande_test" not in st.session_state:
@@ -547,7 +568,7 @@ def main():
       st.subheader(f"Punteggio finale: {punteggio} su {totale} ({percentuale}%)")
 
       if st.button("Ricomincia il test"):
-        resetta_stato_sessione(preserva_chiavi=("stato_prec",))
+        resetta_stato_sessione(preserva_chiavi=("stato_prec", "limite_max_domande"))
         st.rerun()
 
   # ==========================================
@@ -624,7 +645,7 @@ def main():
           st.info(f"La risposta corretta era: `{corr_str}`")
 
         if "spiegazione" in q and q["spiegazione"]:
-          st.markdown(f"> **Spiegazione:** {q['spiegazione']}")
+          st.markdown(f"**Spiegazione:** {q['spiegazione']}")
 
         if st.button("Prossima Domanda ➡️"):
           st.session_state.verificato_corrente = False
@@ -651,7 +672,7 @@ def main():
       )
 
       if st.button("Nuova sessione di allenamento casuale"):
-        resetta_stato_sessione(preserva_chiavi=("stato_prec",))
+        resetta_stato_sessione(preserva_chiavi=("stato_prec", "limite_max_domande"))
         st.rerun()
 
 
