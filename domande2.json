@@ -1085,7 +1085,7 @@
     "tipo":"vero_falso",
     "domanda":"$\\forall f \\in W^{1,\\infty}(\\mathbb{R}^2): f \\in C^1(\\mathbb{R}^2)$?",
     "opzioni":["Vero","Falso"],
-    "risposta_corretta":"Vero",
+    "risposta_corretta":"Falso",
     "spiegazione":""
   },
   {
