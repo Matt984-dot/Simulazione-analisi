@@ -43,6 +43,24 @@ def resetta_stato_sessione(preserva_chiavi=()):
       del st.session_state[k]
 
 
+def prepara_domande_estratte(domande_filtrate, num_pesca, mescola_multiple):
+  estratte = random.sample(domande_filtrate, num_pesca)
+  if not mescola_multiple:
+    return estratte
+
+  preparate = []
+  for q in estratte:
+    copia_q = dict(q)
+    if copia_q.get("tipo") == "multipla" and isinstance(
+        copia_q.get("opzioni"), list
+    ):
+      opzioni_mescolate = list(copia_q["opzioni"])
+      random.shuffle(opzioni_mescolate)
+      copia_q["opzioni"] = opzioni_mescolate
+    preparate.append(copia_q)
+  return preparate
+
+
 @st.cache_resource
 def get_worksheet():
   if "gcp_service_account" not in st.secrets or "sheets" not in st.secrets:
@@ -414,6 +432,11 @@ def main():
       ),
   )
 
+  mescola_multiple = st.sidebar.checkbox(
+      "Mescola opzioni nelle risposte multiple",
+      value=True,
+  )
+
   max_q = len(domande_filtrate)
   if max_q <= 1:
     num_pesca = max_q
@@ -448,6 +471,7 @@ def main():
       argomento_scelto,
       modalita,
       num_pesca,
+      mescola_multiple,
   )
   if (
       "stato_prec" not in st.session_state
@@ -458,7 +482,9 @@ def main():
     st.rerun()
 
   if "domande_test" not in st.session_state:
-    st.session_state.domande_test = random.sample(domande_filtrate, num_pesca)
+    st.session_state.domande_test = prepara_domande_estratte(
+        domande_filtrate, num_pesca, mescola_multiple
+    )
 
   domande = st.session_state.domande_test
 
